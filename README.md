@@ -194,6 +194,13 @@ __pycache__/
 
 Do not publish API keys.
 
+## Web UI (Streamlit)
+
+```bash
+python -m pip install streamlit
+streamlit run app.py
+
+
 ## Assignment mapping
 
 | Requirement | Where |
