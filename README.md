@@ -196,10 +196,14 @@ Do not publish API keys.
 
 ## Web UI (Streamlit)
 
+Same database as the terminal app (`business.db`).
+
 ```bash
 python -m pip install streamlit
 streamlit run app.py
+```
 
+Opens in the browser (usually http://localhost:8501). Stop with Ctrl+C.
 
 ## Assignment mapping
 
@@ -208,6 +212,7 @@ streamlit run app.py
 | Python + OOP | `models/entities.py`, service classes, `InventoryApp` |
 | SQLite | `database/db.py` |
 | Product / inventory / purchase / sales | `services/` + `main.py` |
+| Web UI | `app.py` (Streamlit) |
 | Financial reporting | `ReportService` |
 | LLM / NL queries | `LLMService` |
 | Validation | `utils/validators.py` |
